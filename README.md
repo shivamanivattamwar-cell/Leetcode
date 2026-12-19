@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0697-degree-of-an-array) |
+| [0748-shortest-completing-word](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0817-linked-list-components](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0817-linked-list-components) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0697-degree-of-an-array) |
+| [0748-shortest-completing-word](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0817-linked-list-components](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0817-linked-list-components) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0043-multiply-strings) |
 | [0482-license-key-formatting](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0500-keyboard-row) |
+| [0748-shortest-completing-word](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0844-backspace-string-compare](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
