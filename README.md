@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0031-next-permutation) |
 | [0500-keyboard-row](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0500-keyboard-row) |
+| [0605-can-place-flowers](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0748-shortest-completing-word](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0748-shortest-completing-word) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0605-can-place-flowers) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Simulation
