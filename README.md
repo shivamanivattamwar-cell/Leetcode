@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0278-first-bad-version) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Pigeonhole Principle
 |  |
@@ -189,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivamanivattamwar-cell/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
